@@ -1,16 +1,34 @@
-# React + Vite
+# 🌍 CurrencyWorld — Global Currency Intelligence Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time FinTech dashboard built with React that visualizes currencies across the world with AI-powered chat assistance.
 
-Currently, two official plugins are available:
+## 🔗 Live Demo
+👉 [SantoshKumar902.github.io/currency-world](https://SantoshKumar902.github.io/currency-world)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🗺 **Interactive World Map** — Click any region to explore currencies
+- 💱 **Live Exchange Rates** — Real-time data via ExchangeRate API
+- 🤖 **AI Chat Assistant** — Powered by Claude AI for natural language queries
+- 🔄 **Currency Converter** — Convert between 30+ world currencies
+- 📊 **INR Comparison** — 1 Currency → INR and 1 INR → Currency both ways
+- 🌐 **150+ Countries** — Currency to country mapping with count
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Tech Stack
 
-## Expanding the ESLint configuration
+| Technology | Usage |
+|------------|-------|
+| React + Vite | Frontend Framework |
+| ExchangeRate API | Live Currency Data |
+| Claude AI API | AI Chat Integration |
+| GitHub Pages | Deployment |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Preview
+
+> Real-time currency rates • AI-powered chat • Interactive map
+
+## 👨‍💻 Author
+
+**Santosh Kumar**  
+Final Year B.Tech CSE — Mangalayatan University  
+[GitHub](https://github.com/SantoshKumar902) • [LinkedIn](https://linkedin.com/in/santosh-kumar-sk)
